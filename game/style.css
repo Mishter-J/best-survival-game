@@ -1,0 +1,65 @@
+/* Emberfall Vale page chrome: dark vale backdrop, canvas centered. */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #10140f;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f2e8cf;
+}
+
+#game-shell {
+  position: relative;
+  width: min(1280px, 100vw);
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #3a2c1c;
+  border-radius: 10px;
+  background: #1c2a1a;
+}
+
+#start-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(10, 14, 10, 0.72);
+  border-radius: 10px;
+  text-align: center;
+}
+
+#start-overlay h1 {
+  margin: 0;
+  font-size: 44px;
+  letter-spacing: 1px;
+  color: #ffb45e;
+}
+
+#start-overlay p {
+  margin: 0;
+  font-size: 17px;
+}
+
+#start-button {
+  font: inherit;
+  font-size: 18px;
+  padding: 10px 22px;
+  border: 2px solid #ffb45e;
+  border-radius: 8px;
+  background: #2c1f10;
+  color: #ffd9a0;
+  cursor: pointer;
+}
+
+#controls-hint {
+  font-size: 13px;
+  opacity: 0.85;
+}
